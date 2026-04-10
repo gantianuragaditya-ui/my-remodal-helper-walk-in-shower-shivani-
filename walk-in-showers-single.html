@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Walk-In Showers | MyRemodel Helper — Free Quote Today</title>
+  <meta name="description" content="Transform your bathroom with a custom walk-in shower. Safer, stylish, and installed in as little as 1 day. Get your free quote from local contractors today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+/* ══════════════════════════════════════════
+   MYREMODELHELPER — WALK-IN SHOWERS
+   Landing Page Stylesheet
+   ══════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:       #0C1F3F;
+  --navy-mid:   #142B52;
+  --navy-light: #1E3E6E;
+  --gold:       #C8922A;
+  --gold-light: #E5B04A;
+  --gold-pale:  #FDF3DC;
+  --teal:       #1B7A6E;
+  --teal-light: #E8F5F3;
+  --cream:      #FAF8F5;
+  --cream-mid:  #F0EBE0;
+  --white:      #FFFFFF;
+  --text:       #0C1F3F;
+  --text-mid:   #4A5568;
+  --text-light: #7B8BA5;
+  --border:     rgba(12,31,63,0.10);
+  --border-mid: rgba(12,31,63,0.18);
+  --shadow-sm:  0 2px 8px rgba(12,31,63,0.08);
+  --shadow-md:  0 8px 32px rgba(12,31,63,0.12);
+  --shadow-lg:  0 24px 64px rgba(12,31,63,0.16);
+  --radius-sm:  8px;
+  --radius-md:  14px;
+  --radius-lg:  22px;
+  --radius-xl:  32px;
+}
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* ── TYPOGRAPHY ── */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+em { font-style: italic; color: var(--gold); }
+
+strong { font-weight: 600; }
+
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+  display: block;
+}
+
+.eyebrow--light { color: var(--gold-light); }
+
+/* ── LAYOUT ── */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container--narrow { max-width: 740px; }
+
+.section {
+  padding: 96px 0;
+}
+
+.section__header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.section__header h2 { font-size: clamp(32px, 4vw, 48px); margin-bottom: 16px; }
+
+.section__sub {
+  font-size: 17px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: var(--radius-sm);
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+.btn--gold {
+  background: var(--gold);
+  color: var(--white);
+}
+.btn--gold:hover {
+  background: var(--gold-light);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(200,146,42,0.38);
+}
+
+.btn--dark {
+  background: var(--navy);
+  color: var(--white);
+}
+.btn--dark:hover {
+  background: var(--navy-light);
+  transform: translateY(-1px);
+}
+
+.btn--outline {
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  border: 1.5px solid rgba(255,255,255,0.35);
+}
+.btn--outline:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.6);
+}
+
+.btn--lg  { padding: 16px 34px; font-size: 16px; }
+.btn--xl  { padding: 19px 42px; font-size: 17px; border-radius: var(--radius-md); }
+.btn--full { width: 100%; padding: 16px; font-size: 16px; }
+
+/* ══════════════════════════════════
+   NAV
+══════════════════════════════════ */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy);
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  transition: background 0.3s;
+}
+
+.nav.scrolled {
+  background: rgba(12,31,63,0.97);
+  backdrop-filter: blur(12px);
+}
+
+.nav__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav__logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--white);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  flex: 1;
+}
+
+.nav__links a {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav__links a:hover { color: var(--white); }
+
+.nav__cta { margin-left: auto; white-space: nowrap; }
+
+.nav__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  margin-left: auto;
+}
+
+.nav__hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--white);
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+/* ══════════════════════════════════
+   HERO
+══════════════════════════════════ */
+.hero {
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.hero__bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.hero__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 80px 24px 0;
+  display: grid;
+  grid-template-columns: 1fr 440px;
+  gap: 60px;
+  align-items: start;
+}
+
+.hero__text { padding-top: 16px; }
+
+.hero__h1 {
+  font-size: clamp(42px, 5.5vw, 72px);
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: -1.5px;
+  margin-bottom: 20px;
+  line-height: 1.05;
+}
+
+.hero__sub {
+  font-size: 18px;
+  color: rgba(255,255,255,0.58);
+  line-height: 1.75;
+  max-width: 500px;
+  margin-bottom: 28px;
+}
+
+.hero__sub strong { color: rgba(255,255,255,0.85); font-weight: 500; }
+
+.hero__trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 40px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.8);
+}
+
+.trust-badge svg { color: var(--gold-light); flex-shrink: 0; }
+
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Quote Form Card */
+.hero__form-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  z-index: 2;
+}
+
+.form-card__badge {
+  background: var(--gold-pale);
+  color: var(--gold);
+  border: 1px solid rgba(200,146,42,0.25);
+  border-radius: 40px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.form-card__title {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.form-card__sub {
+  font-size: 14px;
+  color: var(--text-mid);
+  margin-bottom: 24px;
+}
+
+.quote-form { display: flex; flex-direction: column; gap: 0; }
+
+.form-row { margin-bottom: 14px; }
+
+.form-row--two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.field { display: flex; flex-direction: column; gap: 5px; }
+
+.field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--border-mid);
+  border-radius: var(--radius-sm);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--cream);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  appearance: none;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200,146,42,0.15);
+  background: var(--white);
+}
+
+.form-card__fine {
+  font-size: 11px;
+  color: var(--text-light);
+  text-align: center;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.form-card__fine a { color: var(--gold); text-decoration: none; }
+
+.form-card__success {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--teal-light);
+  color: var(--teal);
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+
+.form-card__success h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.form-card__success p {
+  font-size: 15px;
+  color: var(--text-mid);
+}
+
+/* Hero Stats */
+.hero__stats {
+  max-width: 1140px;
+  margin: 64px auto 0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(255,255,255,0.05);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 48px;
+  flex: 1;
+  align-items: center;
+}
+
+.stat__num {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--white);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat__label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  text-align: center;
+}
+
+.stat__div {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.1);
+  flex-shrink: 0;
+}
+
+/* ══════════════════════════════════
+   BENEFITS
+══════════════════════════════════ */
+.benefits { background: var(--cream); }
+
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.benefit-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.benefit-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.benefit-card--accent {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.benefit-card--accent h3 { color: var(--white); }
+.benefit-card--accent p  { color: rgba(255,255,255,0.6); }
+.benefit-card--accent .benefit-card__icon { background: rgba(255,255,255,0.1); }
+
+.benefit-card__icon {
+  width: 48px;
+  height: 48px;
+  background: var(--gold-pale);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.benefit-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* ══════════════════════════════════
+   FEATURES
+══════════════════════════════════ */
+.features { background: var(--white); }
+
+.features__inner {
+  display: grid;
+  grid-template-columns: 1fr 480px;
+  gap: 72px;
+  align-items: center;
+}
+
+.features__text h2 { font-size: clamp(30px, 4vw, 46px); margin-bottom: 16px; }
+.features__text > p { font-size: 16px; color: var(--text-mid); margin-bottom: 28px; }
+
+.feature-list { display: flex; flex-direction: column; gap: 4px; }
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.feature-item:first-child { border-top: 1px solid var(--border); }
+
+.feature-item__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+
+.feature-item strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+
+.feature-item span {
+  font-size: 13px;
+  color: var(--text-mid);
+}
+
+/* Shower illustration */
+.visual-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--cream);
+}
+
+.visual-card__img {
+  height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #E8F0F8 0%, #D4E5F0 50%, #C8D8E8 100%);
+  position: relative;
+}
+
+.shower-illustration {
+  width: 200px;
+  height: 280px;
+  position: relative;
+}
+
+.shower-frame {
+  width: 100%;
+  height: 100%;
+  border: 3px solid #8AAFC8;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #E0EEF8 0%, #D0E4F4 100%);
+}
+
+.shower-wall {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 24px,
+    rgba(140,175,200,0.25) 24px,
+    rgba(140,175,200,0.25) 25px
+  ),
+  repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 24px,
+    rgba(140,175,200,0.25) 24px,
+    rgba(140,175,200,0.25) 25px
+  );
+}
+
+.shower-door {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 30px;
+  width: 3px;
+  background: rgba(140,175,200,0.6);
+}
+
+.shower-head {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.shower-head__circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #8AAFC8;
+  border: 2px solid #6896B4;
+}
+
+.shower-drops {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  margin-top: 6px;
+  margin-left: 2px;
+}
+
+.shower-drops span {
+  display: block;
+  width: 2px;
+  height: 8px;
+  background: rgba(100,150,190,0.5);
+  border-radius: 1px;
+  animation: drop 1.2s ease-in-out infinite;
+}
+
+.shower-drops span:nth-child(2) { animation-delay: 0.15s; }
+.shower-drops span:nth-child(3) { animation-delay: 0.3s; }
+.shower-drops span:nth-child(4) { animation-delay: 0.1s; }
+.shower-drops span:nth-child(5) { animation-delay: 0.25s; }
+.shower-drops span:nth-child(6) { animation-delay: 0.4s; }
+.shower-drops span:nth-child(7) { animation-delay: 0.05s; }
+.shower-drops span:nth-child(8) { animation-delay: 0.2s; }
+.shower-drops span:nth-child(9) { animation-delay: 0.35s; }
+
+@keyframes drop {
+  0%, 100% { opacity: 0.2; transform: translateY(0); }
+  50% { opacity: 0.7; transform: translateY(4px); }
+}
+
+.shower-bench {
+  position: absolute;
+  bottom: 48px;
+  right: 12px;
+  width: 60px;
+  height: 12px;
+  background: #7BA0BC;
+  border-radius: 3px 3px 0 0;
+}
+
+.shower-niche {
+  position: absolute;
+  top: 80px;
+  right: 12px;
+  width: 28px;
+  height: 40px;
+  background: rgba(255,255,255,0.3);
+  border: 1.5px solid rgba(140,175,200,0.5);
+  border-radius: 2px;
+}
+
+.shower-grab-bar {
+  position: absolute;
+  bottom: 80px;
+  left: 10px;
+  width: 8px;
+  height: 60px;
+  background: #8AAFC8;
+  border-radius: 4px;
+}
+
+.shower-floor {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30px;
+  background: repeating-linear-gradient(
+    45deg,
+    #C8D8E8,
+    #C8D8E8 4px,
+    #B8CCD8 4px,
+    #B8CCD8 8px
+  );
+}
+
+.visual-card__tags {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.vtag {
+  position: absolute;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.vtag--tl { top: 16px; left: 16px; }
+.vtag--tr { top: 16px; right: 16px; }
+.vtag--bl { bottom: 16px; left: 16px; }
+.vtag--br { bottom: 16px; right: 16px; }
+
+.features__badges {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.badge-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge-item__icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.badge-item strong {
+  display: block;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.badge-item span {
+  font-size: 12px;
+  color: var(--text-mid);
+}
+
+/* ══════════════════════════════════
+   PROOF STRIP
+══════════════════════════════════ */
+.proof-strip {
+  background: var(--gold);
+  padding: 0;
+  overflow: hidden;
+}
+
+.proof-strip__inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: stretch;
+}
+
+.proof-strip__item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 32px;
+  flex-wrap: wrap;
+}
+
+.proof-strip__sep {
+  width: 1px;
+  background: rgba(255,255,255,0.25);
+  flex-shrink: 0;
+  align-self: stretch;
+}
+
+.proof-strip__item .stars {
+  color: var(--white);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.proof-strip__item span:not(.stars) {
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.proof-strip__item em {
+  color: rgba(255,255,255,0.7);
+  font-size: 13px;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+/* ══════════════════════════════════
+   PROCESS
+══════════════════════════════════ */
+.process { background: var(--cream); }
+
+.process__steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  position: relative;
+}
+
+.process__steps::before {
+  content: '';
+  position: absolute;
+  top: 32px;
+  left: calc(25% - 8px);
+  right: calc(25% - 8px);
+  height: 2px;
+  background: var(--border-mid);
+  z-index: 0;
+}
+
+.step {
+  position: relative;
+  padding: 0 24px;
+  z-index: 1;
+}
+
+.step__num {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--white);
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.step:not(:last-child) .step__line {
+  position: absolute;
+  top: 32px;
+  left: calc(50% + 32px);
+  right: -50%;
+  height: 2px;
+  background: var(--gold);
+  opacity: 0.25;
+  z-index: 0;
+}
+
+.step__content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.step__content p {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.process__cta {
+  text-align: center;
+  margin-top: 56px;
+}
+
+.process__note {
+  font-size: 13px;
+  color: var(--text-light);
+  margin-top: 12px;
+}
+
+/* ══════════════════════════════════
+   REVIEWS
+══════════════════════════════════ */
+.reviews { background: var(--white); }
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.review-card {
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: box-shadow 0.2s;
+}
+
+.review-card:hover { box-shadow: var(--shadow-sm); }
+
+.review-card--featured {
+  background: var(--navy);
+  border-color: var(--navy);
+  position: relative;
+}
+
+.review-card--featured blockquote { color: rgba(255,255,255,0.8); }
+.review-card--featured strong { color: var(--white); }
+.review-card--featured span { color: rgba(255,255,255,0.5); }
+
+.review-card__badge {
+  position: absolute;
+  top: -12px;
+  left: 28px;
+  background: var(--gold);
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.review-card__stars {
+  color: var(--gold);
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.review-card blockquote {
+  font-size: 14px;
+  color: var(--text-mid);
+  line-height: 1.75;
+  font-style: italic;
+  flex: 1;
+}
+
+.review-card__author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewer-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--navy-light);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rv--gold {
+  background: var(--gold);
+}
+
+.review-card__author strong {
+  display: block;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.review-card--featured .review-card__author strong { color: var(--white); }
+
+.review-card__author span {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+/* ══════════════════════════════════
+   FAQ
+══════════════════════════════════ */
+.faq { background: var(--cream); }
+
+.faq__list { display: flex; flex-direction: column; gap: 0; }
+
+.faq__item {
+  border-bottom: 1px solid var(--border-mid);
+}
+
+.faq__item:first-child { border-top: 1px solid var(--border-mid); }
+
+.faq__q {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 20px 0;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: color 0.2s;
+}
+
+.faq__q:hover { color: var(--gold); }
+
+.faq__q[aria-expanded="true"] { color: var(--gold); }
+
+.faq__icon {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform 0.25s;
+  line-height: 1;
+}
+
+.faq__q[aria-expanded="true"] .faq__icon { transform: rotate(45deg); }
+
+.faq__a {
+  font-size: 15px;
+  color: var(--text-mid);
+  line-height: 1.75;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq__a.open {
+  max-height: 200px;
+  padding-bottom: 20px;
+}
+
+/* ══════════════════════════════════
+   BOTTOM CTA
+══════════════════════════════════ */
+.cta-section {
+  background: var(--navy);
+  padding: 96px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(200,146,42,0.08) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.cta-section__inner h2 {
+  font-size: clamp(34px, 5vw, 58px);
+  color: var(--white);
+  margin-bottom: 20px;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-section__inner p {
+  font-size: 17px;
+  color: rgba(255,255,255,0.55);
+  max-width: 480px;
+  margin: 0 auto 36px;
+  line-height: 1.7;
+}
+
+.cta-section__trust {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.45);
+  font-weight: 500;
+}
+
+/* ══════════════════════════════════
+   FOOTER
+══════════════════════════════════ */
+.footer {
+  background: #080F1E;
+  padding: 64px 0 32px;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+
+.footer__logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.footer__brand p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.38);
+  line-height: 1.7;
+  max-width: 280px;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__links strong {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 4px;
+}
+
+.footer__links a {
+  font-size: 14px;
+  color: rgba(255,255,255,0.38);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__links a:hover { color: rgba(255,255,255,0.75); }
+
+.footer__bottom {
+  padding-top: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  flex-wrap: wrap;
+}
+
+/* ══════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════ */
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    padding-bottom: 48px;
+  }
+  .hero__form-card { max-width: 520px; }
+  .hero__stats { display: none; }
+  .features__inner { grid-template-columns: 1fr; }
+  .features__visual { order: -1; }
+  .footer__inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 64px 0; }
+  .benefits__grid { grid-template-columns: 1fr 1fr; }
+  .process__steps { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .process__steps::before { display: none; }
+  .reviews__grid { grid-template-columns: 1fr; }
+  .proof-strip__inner { flex-direction: column; }
+  .proof-strip__sep { width: 100%; height: 1px; }
+  .nav__links { display: none; }
+  .nav__cta { display: none; }
+  .nav__hamburger { display: flex; }
+  .hero__text { padding-top: 0; }
+  .hero__ctas { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 540px) {
+  .benefits__grid { grid-template-columns: 1fr; }
+  .process__steps { grid-template-columns: 1fr; }
+  .form-row--two { grid-template-columns: 1fr; }
+  .footer__inner { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; text-align: center; }
+  .cta-section__trust { flex-direction: column; gap: 12px; }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- ═══ STICKY NAV ═══ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">🚿</span>
+        MyRemodelHelper
+      </a>
+      <nav class="nav__links">
+        <a href="#benefits">Benefits</a>
+        <a href="#features">Features</a>
+        <a href="#process">Process</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <a href="#quote" class="btn btn--gold nav__cta">Get Free Quote</a>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__inner">
+      <div class="hero__text">
+        <div class="eyebrow">Walk-In Shower Installation</div>
+        <h1 class="hero__h1">
+          Your Dream<br />
+          <em>Walk-In Shower</em><br />
+          Awaits
+        </h1>
+        <p class="hero__sub">
+          Safe, stylish, and installed in as little as <strong>one day</strong>. 
+          Connect with vetted local contractors — zero commitment, completely free.
+        </p>
+        <div class="hero__trust">
+          <div class="trust-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Licensed Contractors</span>
+          </div>
+          <div class="trust-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2l2.09 6.26L20 9.27l-4.91 3.85L16.18 19 12 15.77 7.82 19l1.09-5.88L4 9.27l5.91-1.01L12 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>4.9★ Avg Rating</span>
+          </div>
+          <div class="trust-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75M9 7a4 4 0 100-8 4 4 0 000 8z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>50,000+ Homeowners</span>
+          </div>
+        </div>
+        <div class="hero__ctas">
+          <a href="#quote" class="btn btn--gold btn--lg">Get My Free Quote →</a>
+          <a href="#process" class="btn btn--outline btn--lg">See How It Works</a>
+        </div>
+      </div>
+      <div class="hero__form-card" id="quote">
+        <div class="form-card__badge">✦ No Credit Impact · Takes 60 Seconds</div>
+        <h2 class="form-card__title">Get Your Free Estimate</h2>
+        <p class="form-card__sub">Tell us about your project and we'll match you with top local contractors.</p>
+        <form class="quote-form" id="quoteForm">
+          <div class="form-row">
+            <div class="field">
+              <label>Project Type</label>
+              <select required>
+                <option value="">Select project type</option>
+                <option>Walk-In Shower Installation</option>
+                <option>Tub-to-Shower Conversion</option>
+                <option>Full Bathroom Remodel</option>
+                <option>Shower Upgrade / Replacement</option>
+                <option>Accessibility Modification</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Estimated Budget</label>
+              <select required>
+                <option value="">Select budget range</option>
+                <option>Under $3,000</option>
+                <option>$3,000 – $6,000</option>
+                <option>$6,000 – $10,000</option>
+                <option>$10,000 – $20,000</option>
+                <option>$20,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row form-row--two">
+            <div class="field">
+              <label>First Name</label>
+              <input type="text" placeholder="Jane" required />
+            </div>
+            <div class="field">
+              <label>Last Name</label>
+              <input type="text" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>ZIP Code</label>
+              <input type="text" placeholder="90210" maxlength="5" pattern="[0-9]{5}" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="(555) 000-0000" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label>Email Address</label>
+              <input type="email" placeholder="jane@email.com" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn--gold btn--full">
+            Get My Free Quotes Now →
+          </button>
+          <p class="form-card__fine">
+            By submitting, you agree to be contacted by local contractors. No obligation. 
+            <a href="#">Privacy Policy</a>.
+          </p>
+        </form>
+        <div class="form-card__success" id="formSuccess" style="display:none;">
+          <div class="success-icon">✓</div>
+          <h3>Request Submitted!</h3>
+          <p>We're matching you with top-rated contractors in your area. Expect a call within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating stats -->
+    <div class="hero__stats">
+      <div class="stat">
+        <span class="stat__num">50+</span>
+        <span class="stat__label">Vetted Contractors</span>
+      </div>
+      <div class="stat__div"></div>
+      <div class="stat">
+        <span class="stat__num">1 Day</span>
+        <span class="stat__label">Avg. Install Time</span>
+      </div>
+      <div class="stat__div"></div>
+      <div class="stat">
+        <span class="stat__num">Free</span>
+        <span class="stat__label">No-Obligation Quote</span>
+      </div>
+      <div class="stat__div"></div>
+      <div class="stat">
+        <span class="stat__num">Lifetime</span>
+        <span class="stat__label">Warranty Options</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BENEFITS ═══ -->
+  <section class="section benefits" id="benefits">
+    <div class="container">
+      <div class="section__header">
+        <div class="eyebrow">Why Walk-In?</div>
+        <h2>More Than a Shower.<br /><em>A Better Way to Live.</em></h2>
+        <p class="section__sub">Walk-in showers combine safety, style, and savings — a smart upgrade for any home.</p>
+      </div>
+      <div class="benefits__grid">
+        <div class="benefit-card benefit-card--accent">
+          <div class="benefit-card__icon">🦽</div>
+          <h3>Built for Accessibility</h3>
+          <p>Low or zero-threshold entry means no barriers — ideal for seniors, wheelchair users, or anyone with limited mobility.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🛡️</div>
+          <h3>Slip-Resistant Safety</h3>
+          <p>Textured floors and strategically-placed grab bars dramatically reduce the risk of bathroom falls — the #1 home injury.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">💧</div>
+          <h3>Save on Water Bills</h3>
+          <p>Showers use 10–25 gallons vs. up to 70 for a bath. Switch and watch your utility bills drop month after month.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">✨</div>
+          <h3>Spa-Like Luxury</h3>
+          <p>Rainfall heads, frameless glass, custom tile, bench seating — transform your daily routine into a personal retreat.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🏠</div>
+          <h3>Boost Home Value</h3>
+          <p>Updated bathrooms rank among the top ROI home improvements, with walk-in showers as a top buyer preference.</p>
+        </div>
+        <div class="benefit-card">
+          <div class="benefit-card__icon">🧹</div>
+          <h3>Effortless to Clean</h3>
+          <p>No grout lines or hard-to-reach tub edges. A quick rinse keeps your shower looking brand new.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="features__inner">
+        <div class="features__text">
+          <div class="eyebrow">Customization Options</div>
+          <h2>Designed Around <em>You</em></h2>
+          <p>Every walk-in shower we install is custom-configured to your space, style, and needs. Choose from hundreds of combinations:</p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Flooring</strong>
+                <span>Slip-resistant tile, pebble, or solid surface — your choice</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Walls</strong>
+                <span>Ceramic tile, stone, acrylic panels, or Italian porcelain</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Doors</strong>
+                <span>Frameless glass, sliding, pivot, or walk-in open entry</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Showerheads</strong>
+                <span>Rainfall, handheld, dual-function, or body sprays</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Grab Bars</strong>
+                <span>Stylish safety bars installable anywhere in the space</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Seating</strong>
+                <span>Built-in bench, fold-down seat, or removable stool</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-item__dot"></div>
+              <div>
+                <strong>Storage</strong>
+                <span>Recessed niches, corner shelves, anodized hooks</span>
+              </div>
+            </div>
+          </div>
+          <a href="#quote" class="btn btn--dark btn--lg" style="margin-top:32px;">Start Designing Yours →</a>
+        </div>
+        <div class="features__visual">
+          <div class="visual-card">
+            <div class="visual-card__img">
+              <div class="shower-illustration">
+                <div class="shower-frame">
+                  <div class="shower-wall"></div>
+                  <div class="shower-door"></div>
+                  <div class="shower-head">
+                    <div class="shower-head__circle"></div>
+                    <div class="shower-drops">
+                      <span></span><span></span><span></span>
+                      <span></span><span></span><span></span>
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+                  <div class="shower-bench"></div>
+                  <div class="shower-niche"></div>
+                  <div class="shower-grab-bar"></div>
+                  <div class="shower-floor"></div>
+                </div>
+              </div>
+            </div>
+            <div class="visual-card__tags">
+              <span class="vtag vtag--tl">Frameless Glass Door</span>
+              <span class="vtag vtag--tr">Rainfall Head</span>
+              <span class="vtag vtag--bl">Built-In Bench</span>
+              <span class="vtag vtag--br">Grab Bar</span>
+            </div>
+          </div>
+          <div class="features__badges">
+            <div class="badge-item">
+              <div class="badge-item__icon">⚡</div>
+              <div>
+                <strong>1-Day Install</strong>
+                <span>Most projects done same day</span>
+              </div>
+            </div>
+            <div class="badge-item">
+              <div class="badge-item__icon">🏅</div>
+              <div>
+                <strong>Lifetime Warranty</strong>
+                <span>On parts and labor</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SOCIAL PROOF STRIP ═══ -->
+  <div class="proof-strip">
+    <div class="proof-strip__inner">
+      <div class="proof-strip__item">
+        <span class="stars">★★★★★</span>
+        <span>"Installed in one day. Absolutely beautiful."</span>
+        <em>— Karen T., Phoenix AZ</em>
+      </div>
+      <div class="proof-strip__sep"></div>
+      <div class="proof-strip__item">
+        <span class="stars">★★★★★</span>
+        <span>"My mom can shower safely again. Life-changing."</span>
+        <em>— Robert M., Tampa FL</em>
+      </div>
+      <div class="proof-strip__sep"></div>
+      <div class="proof-strip__item">
+        <span class="stars">★★★★★</span>
+        <span>"Best home investment we've made in 10 years."</span>
+        <em>— Lisa & Dan H., Denver CO</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ HOW IT WORKS ═══ -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section__header">
+        <div class="eyebrow">Simple Process</div>
+        <h2>From Quote to<br /><em>Stunning Shower</em></h2>
+        <p class="section__sub">We make it easy. Just a few steps between you and your dream bathroom.</p>
+      </div>
+      <div class="process__steps">
+        <div class="step">
+          <div class="step__num">01</div>
+          <div class="step__line"></div>
+          <div class="step__content">
+            <h3>Submit Your Request</h3>
+            <p>Fill out the quick form above. Takes 60 seconds. No credit check or commitment needed.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">02</div>
+          <div class="step__line"></div>
+          <div class="step__content">
+            <h3>Get Matched</h3>
+            <p>We instantly match you with 3 top-rated, licensed contractors in your ZIP code.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">03</div>
+          <div class="step__line"></div>
+          <div class="step__content">
+            <h3>Compare Free Quotes</h3>
+            <p>Review personalized estimates side by side. Choose the contractor and timeline that works for you.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step__num">04</div>
+          <div class="step__content">
+            <h3>Enjoy Your Shower</h3>
+            <p>Your new walk-in shower is installed — often in a single day — with a warranty you can count on.</p>
+          </div>
+        </div>
+      </div>
+      <div class="process__cta">
+        <a href="#quote" class="btn btn--gold btn--lg">Get Started Free →</a>
+        <p class="process__note">100% free • No obligation • Licensed contractors only</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REVIEWS ═══ -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__header">
+        <div class="eyebrow">Real Homeowners</div>
+        <h2>50,000+ Families<br /><em>Transformed Their Bathrooms</em></h2>
+      </div>
+      <div class="reviews__grid">
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"Working with MyRemodelHelper has been an absolute game-changer for me. Their seamless process of connecting me with local contractors saved me so much time and hassle. The walk-in shower looks incredible."</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar">SR</div>
+            <div>
+              <strong>Sandra R.</strong>
+              <span>Homeowner · Austin, TX</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card review-card--featured">
+          <div class="review-card__badge">Most Helpful</div>
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"My 80-year-old father can now shower independently and safely. The grab bars and slip-resistant floor were exactly what we needed. The contractor was professional, clean, and done by 3pm the same day they started."</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar rv--gold">MK</div>
+            <div>
+              <strong>Michael K.</strong>
+              <span>Homeowner · Scottsdale, AZ</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"I got three quotes within 24 hours and all were reasonable. Chose the middle one and couldn't be happier. The frameless glass doors look so elegant. Our bathroom feels like a luxury hotel now."</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar">TL</div>
+            <div>
+              <strong>Tracy L.</strong>
+              <span>Homeowner · Nashville, TN</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★☆</div>
+          <blockquote>"The process was straightforward and the contractor they matched us with was fantastic. Our old tub-shower combo is now a beautiful open walk-in. Well worth every penny and it was done in one day!"</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar">JP</div>
+            <div>
+              <strong>James & Pat D.</strong>
+              <span>Homeowners · Orlando, FL</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"I was skeptical about using a matching service but this exceeded every expectation. Fast response, great contractor, beautiful shower. Water bills are down too!"</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar">CW</div>
+            <div>
+              <strong>Cheryl W.</strong>
+              <span>Homeowner · Charlotte, NC</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <blockquote>"The rainfall showerhead and bench seat were exactly what I wanted. The whole project came in under budget and on time. I recommend MyRemodelHelper to every neighbor I talk to."</blockquote>
+          <div class="review-card__author">
+            <div class="reviewer-avatar">BN</div>
+            <div>
+              <strong>Brian N.</strong>
+              <span>Homeowner · Portland, OR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="section faq">
+    <div class="container container--narrow">
+      <div class="section__header">
+        <div class="eyebrow">FAQ</div>
+        <h2>Common Questions</h2>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            How long does a walk-in shower installation take?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Most walk-in shower installations are completed in one to two days, depending on the scope of work and materials chosen. Our contractors will confirm the timeline during your free consultation.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            How much does a walk-in shower cost?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Costs vary based on size, materials, and features. Basic installations can start around $2,500, while premium custom showers can range to $15,000+. Our free quotes give you transparent pricing with no hidden fees.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            Are the contractors licensed and insured?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Yes. Every contractor in our network is fully licensed, bonded, and insured. We verify credentials before any contractor can be matched with homeowners in our system.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            Do you offer financing options?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Many of our contractor partners offer flexible financing plans, including low-interest and no-interest options for qualified buyers. Ask about financing when you receive your quote.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            What warranty comes with installation?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Warranty terms vary by contractor, but many offer lifetime warranties on materials and workmanship. We encourage you to ask each contractor about their specific warranty before committing.</div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" aria-expanded="false">
+            Is there any obligation when I request a quote?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__a">Absolutely not. Submitting your information and receiving quotes is completely free and without any obligation. You choose if, when, and who to hire.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ BOTTOM CTA ═══ -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-section__inner">
+        <div class="eyebrow eyebrow--light">Limited Availability</div>
+        <h2>Ready for Your New Walk-In Shower?</h2>
+        <p>Join over 50,000 homeowners who found their perfect contractor through MyRemodelHelper. Takes 60 seconds. Zero commitment.</p>
+        <a href="#quote" class="btn btn--gold btn--xl">Get My Free Quote Today →</a>
+        <div class="cta-section__trust">
+          <span>🔒 Secure & Private</span>
+          <span>✓ No Obligation</span>
+          <span>⚡ Matched in Minutes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">🚿 MyRemodelHelper</div>
+          <p>Connecting homeowners with top-rated local contractors since 2014.</p>
+        </div>
+        <div class="footer__links">
+          <strong>Services</strong>
+          <a href="#">Walk-In Showers</a>
+          <a href="#">Walk-In Tubs</a>
+          <a href="#">Bathroom Remodeling</a>
+          <a href="#">Tub Conversions</a>
+        </div>
+        <div class="footer__links">
+          <strong>Company</strong>
+          <a href="#">About Us</a>
+          <a href="#">How It Works</a>
+          <a href="#">For Contractors</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer__links">
+          <strong>Legal</strong>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility</a>
+          <a href="#">CCPA</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 MyRemodelHelper. All rights reserved.</span>
+        <span>Not a contractor. We connect you with local professionals.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+// ══════════════════════════════════════════
+//   MYREMODELHELPER — Walk-In Showers
+//   Landing Page JavaScript
+// ══════════════════════════════════════════
+
+(function () {
+  'use strict';
+
+  // ── Sticky Nav shadow on scroll ──
+  const nav = document.getElementById('nav');
+  if (nav) {
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+  }
+
+  // ── Mobile hamburger (basic toggle) ──
+  const hamburger = document.getElementById('hamburger');
+  if (hamburger) {
+    hamburger.addEventListener('click', () => {
+      const links = document.querySelector('.nav__links');
+      if (!links) return;
+      const isOpen = links.style.display === 'flex';
+      links.style.cssText = isOpen
+        ? ''
+        : 'display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:#0C1F3F;padding:20px 24px;gap:16px;z-index:99;border-top:1px solid rgba(255,255,255,0.08);';
+    });
+  }
+
+  // ── Quote Form Submission ──
+  const form = document.getElementById('quoteForm');
+  const successMsg = document.getElementById('formSuccess');
+
+  if (form && successMsg) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      // Simple validation check
+      const inputs = form.querySelectorAll('input[required], select[required]');
+      let valid = true;
+      inputs.forEach(input => {
+        if (!input.value.trim()) {
+          valid = false;
+          input.style.borderColor = '#C0392B';
+          input.addEventListener('input', () => {
+            input.style.borderColor = '';
+          }, { once: true });
+        }
+      });
+
+      if (!valid) return;
+
+      // Animate button
+      const btn = form.querySelector('button[type="submit"]');
+      btn.textContent = 'Submitting…';
+      btn.disabled = true;
+
+      setTimeout(() => {
+        form.style.display = 'none';
+        successMsg.style.display = 'block';
+        // Scroll to success message
+        successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 900);
+    });
+  }
+
+  // ── FAQ Accordion ──
+  const faqButtons = document.querySelectorAll('.faq__q');
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', function () {
+      const isOpen = this.getAttribute('aria-expanded') === 'true';
+      const answer = this.nextElementSibling;
+
+      // Close all
+      faqButtons.forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        const a = b.nextElementSibling;
+        if (a) a.classList.remove('open');
+      });
+
+      // Open clicked (if wasn't already open)
+      if (!isOpen) {
+        this.setAttribute('aria-expanded', 'true');
+        if (answer) answer.classList.add('open');
+      }
+    });
+  });
+
+  // ── Filter pill active state (if used) ──
+  const pills = document.querySelectorAll('.filter-pill');
+  pills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      pills.forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+    });
+  });
+
+  // ── Scroll-triggered fade-in animation ──
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  // Observe animatable elements
+  const animatables = document.querySelectorAll(
+    '.benefit-card, .step, .review-card, .feature-item'
+  );
+  animatables.forEach((el, i) => {
+    el.style.cssText += `
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.5s ease ${i * 0.07}s, transform 0.5s ease ${i * 0.07}s;
+    `;
+    observer.observe(el);
+  });
+
+  // Add visible class style
+  const style = document.createElement('style');
+  style.textContent = '.visible { opacity: 1 !important; transform: translateY(0) !important; }';
+  document.head.appendChild(style);
+
+  // ── Smooth phone number formatting ──
+  const phoneInputs = document.querySelectorAll('input[type="tel"]');
+  phoneInputs.forEach(input => {
+    input.addEventListener('input', function () {
+      let val = this.value.replace(/\D/g, '');
+      if (val.length >= 6) {
+        val = `(${val.slice(0,3)}) ${val.slice(3,6)}-${val.slice(6,10)}`;
+      } else if (val.length >= 3) {
+        val = `(${val.slice(0,3)}) ${val.slice(3)}`;
+      }
+      this.value = val;
+    });
+  });
+
+  // ── ZIP code numeric only ──
+  const zipInputs = document.querySelectorAll('input[pattern]');
+  zipInputs.forEach(input => {
+    input.addEventListener('input', function () {
+      this.value = this.value.replace(/\D/g, '').slice(0, 5);
+    });
+  });
+
+})();
+
+  </script>
+</body>
+</html>
